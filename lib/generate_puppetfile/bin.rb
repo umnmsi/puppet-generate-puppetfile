@@ -437,7 +437,7 @@ forge 'https://forge.puppet.com'
 
       # Determine if there are symlinks, either for the default modulename, or for anything in the modulepath
       symlinks = []
-      if (File.exists?('environment.conf') and environment_conf = File.read('environment.conf'))
+      if (File.exist?('environment.conf') and environment_conf = File.read('environment.conf'))
         puts "\nGenerating .fixtures.yml for a controlrepo." unless @options[:silent]
 
         modulepath = ''
